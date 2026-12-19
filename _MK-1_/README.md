@@ -1,4 +1,5 @@
 # MK-1 
+![MK-1 foto](Images/MK-1_PCB.png)
 
 # Description 
 This folder contains all files of PCB design for our first MiniSumo robot **MK-1** from team **NeoSumec**
